@@ -1,4 +1,8 @@
-# UnpaKer ToL – VPK Unpacker Tool
+# <img src="https://raw.githubusercontent.com/Lahrenheit/unpackertol/refs/heads/main/IconGroup108_brown-6.png" width="50" height="50"/> VPK Unpacker Tool - Torrente On-Line
+
+![Stars](https://img.shields.io/github/stars/Lahrenheit/unpackertol?style=flat&label=Stars&color=ff69b4) ![Forks](https://img.shields.io/github/forks/Lahrenheit/unpackertol?style=flat&label=Forks&color=orange) ![Watchers](https://img.shields.io/github/watchers/Lahrenheit/unpackertol?style=flat&label=Watchers&color=blue)
+![Tamaño del repo](https://img.shields.io/github/repo-size/Lahrenheit/unpackertol?style=flat) ![Última versión](https://img.shields.io/github/v/release/Lahrenheit/unpackertol?style=flat&color=success)
+![Descargas totales](https://img.shields.io/github/downloads/Lahrenheit/unpackertol/total?style=flat&color=blue) [![Donate](https://tinyurl.com/2fjj49ru)](http://tinyurl.com/lahrenheit)
 
 🌐 **[Español](#español) · [Português](#português) · [English](#english)**
 
